@@ -1,11 +1,3 @@
-Got it! Here's the full documentation for the bytecode instruction macros in a compact format:
-
----
-
-### Bytecode Instruction Macros
-
-These macros represent Java bytecode instructions, which you can use when creating or manipulating class files. Each macro corresponds to an instruction in the JVM specification.
-
 #### Load/Store Instructions:
 - **`aaload()`**: Loads a reference from an array onto the stack.
 - **`aastore()`**: Stores a reference into an array.
