@@ -7,6 +7,9 @@ These functions manage the **bytecode** section of the Java class file. The byte
 - **`void bytecode_start()`**  
   Initializes the bytecode section. Reserves space for the `bytecode_length` and sets the offset for the bytecode.
 
+- **`void ldc(1)`**
+  Loads the first constant onto the stack
+
 - **`void bytecode_end()`**  
   Finalizes the bytecode section by patching the `bytecode_length` at the reserved location.
 
