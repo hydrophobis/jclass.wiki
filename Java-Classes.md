@@ -1,7 +1,3 @@
-# Java Class File Documentation
-
-Welcome to the comprehensive documentation for the Java class file structure and its related components. Below are the key topics explained in detail:
-
 ## Contents
 
 - [Access Flags](#access-flags)
