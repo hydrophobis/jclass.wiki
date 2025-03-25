@@ -1,17 +1,31 @@
-**ACC_PUBLIC**: The normal Java public modifier<br>
-**ACC_PRIVATE**: The normal Java private modifier<br>
-**ACC_PROTECTED**: The Java protected modifier<br>
-**ACC_STATIC**: Java static modifier<br>
-**ACC_FINAL**: Java final modifier<br>
-**ACC_SUPER**: Class modifier used if the class has a super. For example:<br>
-```c
-ACC_PUBLIC | ACC_SUPER // public class with a super class
-emit_u2("this class name")
-emit_u2("super class name")
-```
+---
 
-**ACC_SYNCHRONIZED**: Synchronized function modifier<br>
-**ACC_NATIVE**: Native function definition<br>
-**ACC_INTERFACE**: Interface<br>
-**ACC_ABSTRACT**: Abstract<br>
-**ACC_STRICT**: Enforces strict floating-point calculations that follow the IEEE 754 standard
+### Generic flags
+
+- **`ACC_PUBLIC`**: The class or member is `public`, making it accessible from any other class.
+
+- **`ACC_PRIVATE`**: The class or member is `private`, restricting access to the defining class only.
+
+- **`ACC_STATIC`**: The class or member is `static`, meaning it belongs to the class itself, not to an instance.
+
+- **`ACC_FINAL`**: The class or member is `final`, meaning it cannot be subclassed or overridden.
+
+#### Function/field flags
+- **`ACC_SYNCHRONIZED`**: The method is `synchronized`, meaning it can only be executed by one thread at a time.
+
+- **`ACC_NATIVE`**: The method is `native`, meaning its implementation is in another language, typically C or C++, and will be linked at runtime.
+
+- **`ACC_PROTECTED`**: The class or member is `protected`, making it accessible within its own package and by subclasses.
+#### Class flags
+- **`ACC_INTERFACE`**: The class is an `interface`, meaning it cannot have instance methods but can contain abstract methods to be implemented by other classes.
+
+- **`ACC_SUPER`**: The class has a superclass. Used with `ACC_PUBLIC` for classes that inherit from a parent class.
+
+- **`ACC_ABSTRACT`**: The class or method is `abstract`, meaning the class cannot be instantiated or the method must be implemented by subclasses.
+
+Setting more than one modifier:
+```c
+ACC_PUBLIC | ACC_SUPER // Public class with a super class
+ACC_PRIVATE | ACC_STATIC | ACC_FINAL // Private static final field
+```
+--- 
