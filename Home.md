@@ -9,7 +9,7 @@ Welcome to the comprehensive documentation for the Java class file structure and
 - [Class Footer](#class-footer)
 - [Code Attribute](#code-attribute)
 
-## Access Flags
+## [Access Flags](https://github.com/hydrophobis/jclass/wiki/JVM-Flags)
 
 ### **`ACC_PUBLIC`**: 
 Marks the class or member as `public`, making it accessible from any other class.
@@ -50,17 +50,17 @@ Marks the class or method as `abstract`, indicating it cannot be instantiated (f
 ### **`ACC_STRICT`**: 
 Forces the JVM to follow the IEEE 754 floating-point standard strictly, ensuring precise floating-point calculations.
 
-## Class Header
+## [Class Header](https://github.com/hydrophobis/jclass/wiki/Class-creation)
 
 - **Magic number**: `0xCAFEBABE` to identify the file as a valid Java class file.
 - **Version**: Java 8 version with minor and major version specified.
 
-## Class Footer
+## [Class Footer](https://github.com/hydrophobis/jclass/wiki/Class-creation)
 
 - **Access flags**: Marks the class's access level, ensuring proper permissions.
 - **Class references**: The current class and its superclass references.
 
-## Code Attribute
+## [Code Attribute](https://github.com/hydrophobis/jclass/wiki/Class-creation)
 
 - **Code Attribute Start**: Defines the start of a code attribute, including the name, stack, and locals.
 - **Code Attribute End**: Completes the code block and adds exception handling or other attributes.
