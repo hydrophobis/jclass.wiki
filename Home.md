@@ -1,6 +1,3 @@
-Here’s a simple Markdown homepage for your Java class file documentation:
-
-```markdown
 # Java Class File Documentation
 
 Welcome to the comprehensive documentation for the Java class file structure and its related components. Below are the key topics explained in detail:
