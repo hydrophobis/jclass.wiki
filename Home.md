@@ -1,4 +1,5 @@
 # jclass documentation
+###### Note: Much of this is inaccurate or poorly described, please use the [pages site](https://hydrophobis.github.io/jclass)
 
 Welcome to the **jclass** documentation! This guide will walk you through various critical parts and their management when working with Java class files. 
 
